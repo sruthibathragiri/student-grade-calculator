@@ -1,0 +1,11 @@
+from grade_calculator import Student, Subject, GradeCalculator, GradeScale
+calculator = GradeCalculator(GradeScale.STANDARD)
+student1 = Student("S001", "Sruthi")
+student1.add_subject(Subject("Math", 85, 100))
+student1.add_subject(Subject("English", 90, 100))
+student1.add_subject(Subject("Science", 95, 100))
+calculator.add_student(student1)
+print(student1)
+print(student1.get_performance_summary())
+print(calculator.get_class_statistics())
+print(calculator.get_ranklist())
